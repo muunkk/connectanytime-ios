@@ -1,5 +1,7 @@
 # ConnectAnytime for iOS
 
+> **Moved:** ConnectAnytime for iOS now lives in [muunkk/connectanytime-mobile](https://github.com/muunkk/connectanytime-mobile) (`ios/`). This repository is archived and read-only; open issues were moved there.
+
 One-tap Connect/Disconnect for the NYU Shanghai VPN on iPhone, without Cisco Secure Client.
 
 Cisco's app makes you type your password, type `push` and approve Duo every time.
